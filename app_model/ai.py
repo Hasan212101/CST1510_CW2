@@ -2,7 +2,7 @@
 from openai import OpenAI, OpenAIError
 
 # --- Settings ---
-AI_PROVIDER = "openrouter"
+AI_PROVIDER = "groq"
 AI_SETTINGS = {
     "groq": {"base_url": "https://api.groq.com/openai/v1", "model": "llama-3.3-70b-versatile"},
     "openai": {"base_url": None, "model": "gpt-4o-mini"},
